@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Rush Flex — GitHub Profili</title>
+  <desc id="bannerDesc">Neon temalı animasyonlu GitHub profil bannerı: Rush Flex, JUNİOR FRONT END DEVELOPER ve github.com/rushflex</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04050C"/>
+      <stop offset="0.48" stop-color="#0A0E27"/>
+      <stop offset="1" stop-color="#140826"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00F0FF" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#00F0FF" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#00F0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowMagenta" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FF2BD6" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#FF2BD6" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FF2BD6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.5"/>
+      <stop offset="0.6" stop-color="#7C3AED" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.35" stop-color="#A5F3FF"/>
+      <stop offset="0.62" stop-color="#00F0FF"/>
+      <stop offset="0.85" stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#FF2BD6"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F0FF"/>
+      <stop offset="1" stop-color="#FF2BD6"/>
+    </linearGradient>
+
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#00F0FF"/>
+      <stop offset="0.5" stop-color="#7C3AED"/>
+      <stop offset="0.75" stop-color="#FF2BD6"/>
+      <stop offset="1" stop-color="#FF2BD6" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="termBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0D1329"/>
+      <stop offset="1" stop-color="#0B0920"/>
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00F0FF" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00F0FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FF2BD6" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#7DD3FC" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+
+    <filter id="blurName" x="-15%" y="-60%" width="130%" height="220%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+
+    <filter id="termShadow" x="-15%" y="-15%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+
+    <clipPath id="frame">
+      <rect x="0" y="0" width="1280" height="340" rx="28"/>
+    </clipPath>
+
+    <style>
+      .o1 { animation: drift1 13s ease-in-out infinite; }
+      .o2 { animation: drift2 16s ease-in-out infinite; }
+      .o3 { animation: drift3 19s ease-in-out infinite; }
+      @keyframes drift1 { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(46px, -28px); } }
+      @keyframes drift2 { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-52px, 34px); } }
+      @keyframes drift3 { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(0, -20px); } }
+
+      .scan { animation: scan 9s linear infinite; }
+      @keyframes scan { 0% { transform: translateY(0); } 100% { transform: translateY(450px); } }
+
+      .blink { animation: blink 1.1s steps(1, end) infinite; }
+      @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+
+      .pulse { animation: pulse 1.8s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+
+      .tw { animation: twinkle 3.6s ease-in-out infinite; }
+      @keyframes twinkle { 0%, 100% { opacity: 0.15; } 50% { opacity: 0.9; } }
+
+      .bar { animation: shimmer 5.5s linear infinite; }
+      @keyframes shimmer { 0% { transform: translateX(-240px); } 100% { transform: translateX(1300px); } }
+
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- arka plan -->
+    <rect x="0" y="0" width="1280" height="340" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1280" height="340" fill="url(#grid)"/>
+
+    <!-- ışık küreleri -->
+    <g class="o1"><circle cx="120" cy="330" r="240" fill="url(#glowCyan)"/></g>
+    <g class="o2"><circle cx="1170" cy="10" r="240" fill="url(#glowMagenta)"/></g>
+    <g class="o3"><circle cx="640" cy="160" r="190" fill="url(#glowPurple)" opacity="0.55"/></g>
+
+    <!-- ince ışık çizgileri -->
+    <path d="M -40 360 L 430 -30" stroke="url(#beam)" stroke-width="1.2" opacity="0.35"/>
+    <path d="M 860 370 L 1330 -20" stroke="url(#beam)" stroke-width="1.2" opacity="0.22"/>
+
+    <!-- parıltılar -->
+    <g fill="#00F0FF">
+      <circle class="tw" cx="310" cy="58" r="1.6" style="animation-delay:-0.4s"/>
+      <circle class="tw" cx="520" cy="96" r="1.2" style="animation-delay:-1.7s; animation-duration:4.4s"/>
+      <circle class="tw" cx="700" cy="46" r="1.8" style="animation-delay:-2.6s"/>
+      <circle class="tw" cx="745" cy="300" r="1.4" style="animation-delay:-0.9s; animation-duration:5s"/>
+      <circle class="tw" cx="430" cy="300" r="1.3" style="animation-delay:-2.1s"/>
+    </g>
+    <g fill="#FF2BD6">
+      <circle class="tw" cx="600" cy="68" r="1.5" style="animation-delay:-1.1s; animation-duration:4.1s"/>
+      <circle class="tw" cx="380" cy="128" r="1.1" style="animation-delay:-3s"/>
+      <circle class="tw" cx="128" cy="120" r="1.4" style="animation-delay:-1.4s"/>
+      <circle class="tw" cx="1010" cy="34" r="1.5" style="animation-delay:-2.2s; animation-duration:4.8s"/>
+    </g>
+    <g fill="#FFFFFF">
+      <circle class="tw" cx="250" cy="34" r="1.2" style="animation-delay:-0.7s; animation-duration:5.2s"/>
+      <circle class="tw" cx="660" cy="316" r="1.2" style="animation-delay:-2.8s"/>
+      <circle class="tw" cx="470" cy="176" r="1" style="animation-delay:-1.9s"/>
+    </g>
+
+    <!-- tarama efekti -->
+    <g class="scan"><rect x="0" y="-70" width="1280" height="70" fill="url(#scanGrad)"/></g>
+
+    <!-- köşe braketleri -->
+    <g fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" opacity="0.55">
+      <path d="M 20 48 V 36 Q 20 20 36 20 H 52"/>
+      <path d="M 1260 48 V 36 Q 1260 20 1244 20 H 1228"/>
+    </g>
+    <g fill="none" stroke="#FF2BD6" stroke-width="2" stroke-linecap="round" opacity="0.45">
+      <path d="M 20 292 V 304 Q 20 320 36 320 H 52"/>
+      <path d="M 1260 292 V 304 Q 1260 320 1244 320 H 1228"/>
+    </g>
+
+    <!-- durum etiketi -->
+    <rect x="64" y="40" width="190" height="30" rx="15" fill="#00F0FF" fill-opacity="0.07" stroke="#00F0FF" stroke-opacity="0.35"/>
+    <circle class="pulse" cx="84" cy="55" r="4" fill="#34D399"/>
+    <text x="96" y="59.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#7DF9FF">SYSTEM ONLINE</text>
+
+    <!-- isim -->
+    <text x="63" y="177" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="1" fill="#00F0FF" opacity="0.6" filter="url(#blurName)">RUSH FLEX</text>
+    <text x="64" y="176" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="1" fill="url(#nameGrad)">RUSH FLEX</text>
+
+    <rect x="66" y="199" width="76" height="5" rx="2.5" fill="url(#accent)"/>
+
+    <!-- unvan -->
+    <text x="66" y="232" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="16.5" font-weight="700" letter-spacing="2" fill="#A8BBD8"><tspan fill="#00F0FF">&gt;_</tspan> JUNİOR FRONT END DEVELOPER</text>
+
+    <!-- github adresi -->
+    <g transform="translate(66, 250)">
+      <path transform="scale(1.05)" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z" fill="#7DD3FC"/>
+    </g>
+    <text x="91" y="265" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14.5" fill="#7DD3FC">github.com/<tspan fill="#E2E8F0" font-weight="700">rushflex</tspan></text>
+
+    <!-- terminal penceresi -->
+    <g filter="url(#termShadow)">
+      <rect x="788" y="48" width="428" height="238" rx="16" fill="url(#termBg)" stroke="#00F0FF" stroke-opacity="0.32" stroke-width="1.2"/>
+      <path d="M 788 64 Q 788 48 804 48 H 1200 Q 1216 48 1216 64 V 90 H 788 Z" fill="#FFFFFF" fill-opacity="0.035"/>
+      <line x1="788" y1="90" x2="1216" y2="90" stroke="#94A3B8" stroke-opacity="0.16"/>
+      <circle cx="812" cy="69" r="4.5" fill="#FF5F57"/>
+      <circle cx="830" cy="69" r="4.5" fill="#FEBC2E"/>
+      <circle cx="848" cy="69" r="4.5" fill="#28C840"/>
+      <text x="1002" y="73" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" fill="#64748B">bash — profile</text>
+    </g>
+
+    <g font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" fill="#C9D1D9">
+      <text x="812" y="121"><tspan fill="#FF2BD6">$</tspan> <tspan fill="#E2E8F0">whoami</tspan></text>
+      <text x="812" y="145" font-size="14" font-weight="700" fill="#FFFFFF">Rush Flex</text>
+
+      <text x="812" y="171"><tspan fill="#FF2BD6">$</tspan> <tspan fill="#E2E8F0">cat motto.txt</tspan></text>
+      <text x="812" y="194" fill="#A5F3FF">"Code. Break. Learn. Repeat."</text>
+
+      <text x="812" y="220"><tspan fill="#FF2BD6">$</tspan> <tspan fill="#E2E8F0">git status</tspan></text>
+      <text x="812" y="243" fill="#34D399">On branch main</text>
+
+      <text x="812" y="269"><tspan fill="#FF2BD6">$</tspan> </text>
+    </g>
+    <rect class="blink" x="831" y="255" width="9" height="15" rx="1.5" fill="#00F0FF"/>
+
+    <!-- alt neon çizgi -->
+    <rect x="0" y="336" width="1280" height="4" fill="url(#lineGrad)"/>
+    <g class="bar"><rect x="0" y="337" width="220" height="2" fill="#FFFFFF" fill-opacity="0.85"/></g>
+
+    <!-- çerçeve -->
+    <rect x="0.6" y="0.6" width="1278.8" height="338.8" rx="27.4" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  </g>
+</svg>
