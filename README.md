@@ -1,6 +1,7 @@
 <!--
   ✨ GitHub Profil README'si — neon cyberpunk tema
-  Bu dosya otomatik oluşturuldu. Yeniden üretmek için: kur.bat
+  Bu dosya kur.bat ile oluşturuldu; "[ 03 ] — Öne Çıkan Projeler" bölümü sonradan elle eklendi.
+  Dikkat: kur.ps1 yeniden çalıştırılırsa bu bölüm silinir.
   Palet: neon cyan #00F0FF • magenta #FF2BD6 • mor #7C3AED • gece #0D1117
 -->
 
@@ -70,7 +71,58 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<h2 align="center"><samp>[ 03 ] — GitHub DNA'm</samp></h2>
+<h2 align="center"><samp>[ 03 ] — Öne Çıkan Projeler</samp></h2>
+
+<p align="center"><sub>Son dönemde geliştirdiğim açık kaynak projeler — hepsi sıfır bağımlılıkla, tek başına çalışır.</sub></p>
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>🎨 RushFlex Portfolio</h3>
+      <p>Neon cyberpunk kişisel portfolyo: proje filtreleri, canlı istatistikler ve iletişim bölümü. Saf HTML, CSS ve JavaScript.</p>
+      <p>🔗 <a href="https://rushflex.github.io/rushflex-portfolio/"><b>Canlı Demo</b></a> &nbsp;•&nbsp; <a href="https://github.com/rushflex/rushflex-portfolio">Kaynak Kodu</a></p>
+      <p><sub><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></sub></p>
+    </td>
+    <td valign="top" width="50%">
+      <h3>🧩 Corenya UI</h3>
+      <p>Neon cyberpunk estetiğinde, sıfır bağımlılıklı CSS + JS bileşen kütüphanesi: butonlar, kartlar, formlar, modal, toast, sekmeler ve Türkçe dokümantasyon.</p>
+      <p>🔗 <a href="https://rushflex.github.io/corenya-ui/"><b>Canlı Demo</b></a> &nbsp;•&nbsp; <a href="https://github.com/rushflex/corenya-ui">Kaynak Kodu</a></p>
+      <p><sub><code>CSS</code> · <code>JavaScript</code> · <code>Bileşen Kütüphanesi</code></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>🌈 Corenya Gradient</h3>
+      <p>Minecraft sunucuları için gradient ve renk kodu üretici: MiniMessage, legacy <code>§</code> ve config <code>&amp;</code> biçimleri, hazır paletler, tek tıkla kopyalama.</p>
+      <p>🔗 <a href="https://rushflex.github.io/corenya-gradient/"><b>Canlı Demo</b></a> &nbsp;•&nbsp; <a href="https://github.com/rushflex/corenya-gradient">Kaynak Kodu</a></p>
+      <p><sub><code>JavaScript</code> · <code>Minecraft</code> · <code>Araç</code></sub></p>
+    </td>
+    <td valign="top" width="50%">
+      <h3>✅ Neon Kanban</h3>
+      <p>Sürükle-bırak destekli, çevrimdışı çalışan PWA görev panosu. Veriler yalnızca tarayıcıda saklanır; arama, filtreler ve öncelik yönetimi içerir.</p>
+      <p>🔗 <a href="https://rushflex.github.io/neon-kanban/"><b>Canlı Demo</b></a> &nbsp;•&nbsp; <a href="https://github.com/rushflex/neon-kanban">Kaynak Kodu</a></p>
+      <p><sub><code>PWA</code> · <code>localStorage</code> · <code>JavaScript</code></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>🌤️ Neon Hava</h3>
+      <p>Open-Meteo verileriyle çalışan Türkçe hava durumu uygulaması: anlık, saatlik ve 7 günlük tahmin, şehir arama, °C/°F geçişi. API anahtarı gerekmez.</p>
+      <p>🔗 <a href="https://rushflex.github.io/neon-weather/"><b>Canlı Demo</b></a> &nbsp;•&nbsp; <a href="https://github.com/rushflex/neon-weather">Kaynak Kodu</a></p>
+      <p><sub><code>Open-Meteo</code> · <code>JavaScript</code> · <code>Hava Durumu</code></sub></p>
+    </td>
+    <td valign="top" width="50%">
+      <h3>🧰 corenya-utils</h3>
+      <p>Sıfır bağımlılıklı, Türkçe odaklı ESM JavaScript yardımcı kütüphanesi: 9 modül, 129 yardımcı fonksiyon, TypeScript tipleri ve 72 birim testi.</p>
+      <p>📦 <a href="https://github.com/rushflex/corenya-utils"><b>Kaynak Kodu</b></a> &nbsp;•&nbsp; <a href="https://github.com/rushflex/corenya-utils/actions/workflows/test.yml">Testler (CI)</a></p>
+      <p><sub><code>ESM</code> · <code>TypeScript Tipleri</code> · <code>Kütüphane</code></sub></p>
+    </td>
+  </tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<h2 align="center"><samp>[ 04 ] — GitHub DNA'm</samp></h2>
 
 <div align="center">
   <a href="https://github.com/rushflex">
@@ -104,7 +156,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<h2 align="center"><samp>[ 04 ] — Katkı Yılanı</samp></h2>
+<h2 align="center"><samp>[ 05 ] — Katkı Yılanı</samp></h2>
 
 <div align="center">
   <picture>
